@@ -59,7 +59,7 @@ sahayak_app/lib/
 ├── screens/                  # one folder per module (splash, onboarding, home, chat, tutorials,
 │                             #   scam, privacy, reminders, sos, settings)
 └── widgets/                  # BigButton, ModuleTile, DemoBanner, ChatBubble, MicButton, ErrorCard
-assets/data/ tutorials.json, demo_scam.json, demo_privacy.json, demo_reminders.json, demo_sos.json
+assets/data/ tutorials.json   (demo samples live in lib/data/demo_data.dart)
 ```
 
 **Dependencies (minimal):**
@@ -157,12 +157,12 @@ App                        FastAPI                         Gemini
 | Topic | Decision |
 |---|---|
 | SDK | Official `google-genai` (`pip install -U google-genai`), `from google import genai`, `client = genai.Client(api_key=settings.gemini_api_key)`. |
-| API style | Google's current docs present the **Interactions API** (`client.interactions.create(model=…, input=…, system_instruction=…, generation_config={"max_output_tokens": …})`). We use **stateless mode** (`store=False`) and resend the short history, so the server keeps no state. If the installed SDK version still documents `client.models.generate_content`, either works; the exact call is confirmed against the installed SDK during implementation and isolated in `gemini_client.py`. |
+| API style | `client.aio.models.generate_content(model, contents, config=GenerateContentConfig(system_instruction, max_output_tokens))` from `google-genai` 3.7.0. Chosen over the newer Interactions API because it is typed and easy to explain; the call is isolated in `gemini_client.py`. Backend is stateless; the app resends up to 6 history turns. |
 | Model | **`gemini-3.5-flash-lite`** (Stable; Google: "fastest, most cost-effective 3.5 model"). Set via `GEMINI_MODEL` in `.env`. Fallback candidate: `gemini-3.1-flash-lite` (Stable). Avoid preview models and the deprecated `gemini-2.5-*`. |
-| Temperature | Not set — Google states Gemini 3.6+/4 models ignore it; brevity is controlled by the prompt + `max_output_tokens: 200`. |
+| Temperature | Not set — Google states Gemini 3.6+/4 models ignore it; brevity is controlled by the prompt + `max_output_tokens: 400`. |
 | Authentication | API key from Google AI Studio, stored in backend `.env` as `GEMINI_API_KEY`. Never in Flutter, never in Git (`.gitignore` covers `.env`). |
 | Timeout | `asyncio.wait_for(…, 20)` around the call (SDK call run in a thread if no async variant). |
-| Quota | Free-tier limits are per Google Cloud project and reset at midnight Pacific. Local rate limit (10/min/IP) + max 500-char input + 200 output tokens + max 6 history turns keep usage low. 429 from Gemini → `quota_exceeded`. Live limits: AI Studio → Rate limits page. |
+| Quota | Free-tier limits are per Google Cloud project and reset at midnight Pacific. Local rate limit (10/min/IP) + max 500-char input + 400 output tokens + max 6 history turns keep usage low. 429 from Gemini → `quota_exceeded`. Live limits: AI Studio → Rate limits page. |
 
 ### System instruction (summary)
 > You are SAHAYAK, a patient helper for elderly people in India who are new to smartphones.
@@ -222,7 +222,7 @@ No server database. On-device: `shared_preferences` keys:
 GEMINI_API_KEY=your-key-here
 GEMINI_MODEL=gemini-3.5-flash-lite
 GEMINI_TIMEOUT_SECONDS=20
-MAX_OUTPUT_TOKENS=200
+MAX_OUTPUT_TOKENS=400
 RATE_LIMIT_PER_MINUTE=10
 ```
 

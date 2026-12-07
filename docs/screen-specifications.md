@@ -36,7 +36,7 @@ Warm blush background, serif headings, soft tinted cards with round icon chips a
 
 App bar: no coloured bar — blush background, 48 dp white round back button, serif title.
 
-### Typography (at default text scale 1.2×)
+### Typography (sizes at the default "Large" text setting)
 Headings: **Lora** (SemiBold) / **Noto Serif Devanagari** for Hindi. Body and buttons: **Noto Sans** / **Noto Sans Devanagari** (kept sans for readability). All bundled in the app via `google_fonts` or as assets.
 | Style | Size (sp) | Weight | Use |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Headings: **Lora** (SemiBold) / **Noto Serif Devanagari** for Hindi. Body and bu
 | Label | 20 | SemiBold | Buttons |
 | Caption | 17 | Regular | Hints, timestamps (minimum anywhere) |
 
-Text-size setting: Normal 1.0×, **Large 1.2× (default)**, Extra large 1.4×. Layouts scroll; nothing truncates.
+Text-size setting: Normal 0.9×, **Large 1.0× (default)**, Extra large 1.2× (applied on top of the phone's own font scale, capped at 1.3×). Layouts scroll; nothing truncates.
 
 ### Components
 | Component | Spec |

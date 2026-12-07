@@ -31,5 +31,21 @@ Token-efficient: a few meaningful checks per milestone, one integration pass, on
 - All demo screens show DEMO banner.
 - `git log -p | grep -i "AIza"` returns nothing (no key committed).
 
-## Results
-_No tests executed yet._
+## Results (2026-12-07)
+
+| ID | Result | Notes |
+|---|---|---|
+| AT-01 | ✅ Passed | pytest |
+| AT-02 | ✅ Passed | pytest (parametrised validation cases) |
+| AT-03 | ✅ Passed | pytest, Gemini mocked; also real-client timeout mapping |
+| AT-04 | ⏸ Not executed | Needs `GEMINI_API_KEY` in `sahayak_backend/.env` → `pytest -m live -s` |
+| AT-05 | ✅ Passed | `flutter analyze`: no issues |
+| AT-06 | ✅ Passed | Widget test: Hindi Home labels |
+| AT-07 | ✅ Passed | 10 tutorials, EN/HI step counts equal |
+| AT-08 | ✅ Passed | 3 scam samples UNSAFE, bank sample SAFE |
+| Build | ✅ Passed | `flutter build apk --debug` → `app-debug.apk` |
+| Secret scan | ✅ Passed | No API-key pattern in git history |
+| IT-01 … IT-05 | ⏸ Not executed | Need a phone/emulator and a live key (no Android device was connected) |
+| Final manual checks | ⏸ Not executed | Need a device |
+
+Totals: backend 9 passed (2 live deselected); Flutter 4 passed.
