@@ -15,7 +15,7 @@ Status values: Not started · In progress · Completed (code done, automated che
 | Privacy Protection | Demonstration | Completed | Not tested on device |
 | Reminders | Demonstration | Completed | Not tested on device |
 | Emergency SOS | Demonstration | Completed | Not tested on device |
-| Backend OTP/phone masking (FR-18) | Optional | Not started | Awaiting decision |
+| Backend OTP/phone masking (FR-18) | Optional | Dropped (team decision 2026-12-07) | — |
 | Smartphone advisor (FR-19) | Optional | Not started | — |
 
 ## Documentation
@@ -32,12 +32,11 @@ Status values: Not started · In progress · Completed (code done, automated che
 
 ## Build
 - `flutter build apk --debug` succeeded → `sahayak_app/build/app/outputs/flutter-apk/app-debug.apk`.
-- Release APK not built yet (build it with your laptop IP; see README).
+- `flutter build apk --release --dart-define=API_BASE_URL=http://192.168.1.9:8000` succeeded → `app-release.apk` (50.7 MB). If the laptop IP changes, change it in the app under Settings → Server address (no rebuild needed).
 
 ## Git
 - Local repo initialised, remote `origin` = `ShreyanshRepoDir/SAHAYAK`.
-- Milestone commits 1–5 made locally.
-- **Not pushed yet.**
+- Milestone commits 1–5 pushed to `origin/main` (verified: remote HEAD = local HEAD).
 
 ## To reach "Verified"
 1. ~~Live Gemini test~~ done 2026-12-07.
@@ -45,5 +44,6 @@ Status values: Not started · In progress · Completed (code done, automated che
 
 ## Log
 - 2026-12-07 — Planning docs written; UI/UX approved.
+- 2026-12-07 — FR-18 (backend OTP masking) dropped by team decision. Release APK built.
 - 2026-12-07 — Live Gemini verified (EN/HI). `gemini-3.8-flash` was overloaded (503), so added `GEMINI_FALLBACK_MODEL` (default `gemini-3.5-flash-lite`) and an `ai_busy` error code.
 - 2026-12-07 — Backend, Flutter app (all screens), tutorials and demo modules built; tests pass; debug APK built; docs updated.

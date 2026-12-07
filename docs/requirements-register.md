@@ -25,7 +25,7 @@
 | FR-15 | SOS demo: big SOS button, sample contacts, sample location, sample message, demo confirmation. | Demonstration | P1 | MP, SYN O3 | Completed |
 | FR-16 | Every demonstration screen shows a visible "Demo – sample data" label. | Demonstration | P1 | MP, REC R3 | Completed |
 | FR-17 | Settings: language, text size, speech speed, server address, about/disclaimer. | Functional | P2 | ASM | Completed |
-| FR-18 | Backend masks OTPs/phone numbers in chat text before calling Gemini. | Functional | P3 | REC R1 (awaiting decision) | Not started (awaiting decision) |
+| FR-18 | Backend masks OTPs/phone numbers in chat text before calling Gemini. | Functional | P3 | REC R1 (declined by team) | Dropped (out of scope) |
 | FR-19 | Smartphone advisor (4 questions → suggested phones). | Optional | P3 | SYN O3 | Not started (optional) |
 
 ## Non-functional requirements

@@ -85,7 +85,6 @@ sahayak_backend/
 │   ├── schemas.py       # Pydantic request/response models
 │   ├── gemini_client.py # google-genai wrapper: prompt, timeout, error mapping
 │   ├── prompts.py       # system instructions (EN/HI)
-│   ├── masking.py       # optional OTP/phone masking (FR-18, pending decision)
 │   └── rate_limit.py    # tiny in-memory per-IP limiter
 ├── tests/test_api.py    # a few essential tests (Gemini mocked + 1 live smoke test)
 ├── requirements.txt     # fastapi, uvicorn, google-genai, pydantic-settings, python-dotenv, pytest, httpx

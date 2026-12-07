@@ -43,7 +43,7 @@ Token-efficient: a few meaningful checks per milestone, one integration pass, on
 | AT-06 | ✅ Passed | Widget test: Hindi Home labels |
 | AT-07 | ✅ Passed | 10 tutorials, EN/HI step counts equal |
 | AT-08 | ✅ Passed | 3 scam samples UNSAFE, bank sample SAFE |
-| Build | ✅ Passed | `flutter build apk --debug` → `app-debug.apk` |
+| Build | ✅ Passed | Debug APK, and release APK (50.7 MB) |
 | Secret scan | ✅ Passed | No API-key pattern in git history |
 | Backend E2E (HTTP) | ✅ Passed | Running server: EN answer, follow-up used context, HI answer in Devanagari, OTP question → scam warning + 1930. One request got `ai_busy` 503 when both models were overloaded; retry succeeded |
 | IT-01 … IT-05 | ⏸ Not executed | Need a phone/emulator (no Android device was connected) |

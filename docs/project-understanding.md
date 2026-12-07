@@ -65,7 +65,7 @@ These are documentation issues, not software issues — fix them in the final re
 
 | ID | Recommendation | Why | Cost |
 |---|---|---|---|
-| R1 | Add simple regex masking of 4–8 digit OTPs and 10-digit phone numbers on the **backend** before chat text is sent to Gemini. | Partially honours Objective O2 for the real chatbot at very low cost; becomes a genuine (small) privacy feature you can show. | ~30 lines of Python. **Needs your yes** because you defined privacy as demo-only. |
+| R1 | Add simple regex masking of 4–8 digit OTPs and 10-digit phone numbers on the **backend** before chat text is sent to Gemini. | Partially honours Objective O2 for the real chatbot at very low cost; becomes a genuine (small) privacy feature you can show. | ~30 lines of Python. **Decision 2026-12-07: not adopted** — masking stays a demonstration only. |
 | R2 | Add a "Listen" button on tutorial steps (TTS). | Voice-first promise; reuses TTS already built for chat. | Very low. |
 | R3 | Show a "Demo" banner on every demonstration screen. | Honesty at evaluation; examiners can't mistake demos for real features. | Very low. |
 | R4 | Keep the backend stateless; the app sends the last few chat turns. | No database needed on the server. | None. |
