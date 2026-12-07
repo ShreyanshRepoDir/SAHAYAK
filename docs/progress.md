@@ -9,7 +9,7 @@ Status values: Not started · In progress · Completed (code done, automated che
 | Module | Type | Implementation status | Testing status |
 |---|---|---|---|
 | Onboarding, Home, Settings, navigation | Functional | Completed | Analyzer clean; Hindi widget test passed; not yet tried on a device |
-| AI Voice Assistant | Functional | **In progress** — code complete | Backend tests pass with Gemini mocked. **No real Gemini reply received yet** (no API key configured). Voice not tried on a device |
+| AI Voice Assistant | Functional | Completed — **real Gemini replies received** (EN + HI) through the running backend | Live tests passed. Still to verify on a phone: voice input, spoken reply, app display (IT-01…IT-05) |
 | Smartphone Tutorials (10) | Functional | Completed | Content test passed; not yet tried on a device |
 | Scam Shield | Demonstration | Completed | Classifier test passed |
 | Privacy Protection | Demonstration | Completed | Not tested on device |
@@ -36,13 +36,14 @@ Status values: Not started · In progress · Completed (code done, automated che
 
 ## Git
 - Local repo initialised, remote `origin` = `ShreyanshRepoDir/SAHAYAK`.
-- Milestone commits 1–4 made locally. Milestone 5 after live verification.
+- Milestone commits 1–5 made locally.
 - **Not pushed yet.**
 
 ## To reach "Verified"
-1. Put a Gemini key in `sahayak_backend/.env`; run `pytest -m live -s`.
+1. ~~Live Gemini test~~ done 2026-12-07.
 2. Run the app on a phone or emulator; run IT-01 … IT-05 from the test plan.
 
 ## Log
 - 2026-12-07 — Planning docs written; UI/UX approved.
+- 2026-12-07 — Live Gemini verified (EN/HI). `gemini-3.8-flash` was overloaded (503), so added `GEMINI_FALLBACK_MODEL` (default `gemini-3.5-flash-lite`) and an `ai_busy` error code.
 - 2026-12-07 — Backend, Flutter app (all screens), tutorials and demo modules built; tests pass; debug APK built; docs updated.

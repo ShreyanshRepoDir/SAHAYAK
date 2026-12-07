@@ -15,6 +15,8 @@ class Settings(BaseSettings):
     # Stable, fast, low-cost model (checked against Google's model list on 2026-12-07).
     # Change it in .env without touching code if Google retires it.
     gemini_model: str = "gemini-3.5-flash-lite"
+    # Tried once if the main model is overloaded or out of quota. Empty = no fallback.
+    gemini_fallback_model: str = "gemini-3.5-flash-lite"
     gemini_timeout_seconds: float = 20.0
     max_output_tokens: int = 400
     rate_limit_per_minute: int = 10

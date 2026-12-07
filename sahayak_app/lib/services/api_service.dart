@@ -56,7 +56,7 @@ class ApiService {
     final code = (data['error'] is Map) ? data['error']['code'] as String? : null;
     throw ApiException(switch (code) {
       'ai_timeout' => 'timeout',
-      'quota_exceeded' || 'rate_limited' => 'busy',
+      'quota_exceeded' || 'rate_limited' || 'ai_busy' => 'busy',
       'ai_not_configured' => 'not_configured',
       _ => 'server',
     });

@@ -11,8 +11,8 @@
 | FR-01 | App supports English and Hindi for all UI text; user picks language at first launch and can change it in Settings. | Functional | P1 | MP, PPT FR1 | Completed |
 | FR-02 | User can ask a question by voice (Android speech recognition, `en-IN` / `hi-IN`). | Functional | P1 | SYN O1, PPT FR1 | In progress (needs device check) |
 | FR-03 | User can type a question as a fallback. | Functional | P1 | ASM | Completed |
-| FR-04 | The question is sent to the FastAPI backend, which gets a real response from the Gemini API. | Functional | P1 | MP | In progress (live Gemini not yet verified) |
-| FR-05 | Responses are at most 3 short, non-technical sentences in the selected language. | Functional | P1 | SYN O1 | In progress (live Gemini not yet verified) |
+| FR-04 | The question is sent to the FastAPI backend, which gets a real response from the Gemini API. | Functional | P1 | MP | Completed (live Gemini verified; device check pending) |
+| FR-05 | Responses are at most 3 short, non-technical sentences in the selected language. | Functional | P1 | SYN O1 | Completed (live Gemini verified; device check pending) |
 | FR-06 | Responses are shown in large text and spoken aloud (TTS); user can replay or stop speech. | Functional | P1 | SYN O1, PPT | In progress (needs device check) |
 | FR-07 | The chat shows loading ("Thinking…") and friendly error states with a Retry option. | Functional | P1 | MP | Completed |
 | FR-08 | Recent conversation turns (max 6) are sent as context so follow-up questions work. | Functional | P2 | MP | Completed |

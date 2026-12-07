@@ -162,7 +162,7 @@ App                        FastAPI                         Gemini
 | Temperature | Not set — Google states Gemini 3.6+/4 models ignore it; brevity is controlled by the prompt + `max_output_tokens: 400`. |
 | Authentication | API key from Google AI Studio, stored in backend `.env` as `GEMINI_API_KEY`. Never in Flutter, never in Git (`.gitignore` covers `.env`). |
 | Timeout | `asyncio.wait_for(…, 20)` around the call (SDK call run in a thread if no async variant). |
-| Quota | Free-tier limits are per Google Cloud project and reset at midnight Pacific. Local rate limit (10/min/IP) + max 500-char input + 400 output tokens + max 6 history turns keep usage low. 429 from Gemini → `quota_exceeded`. Live limits: AI Studio → Rate limits page. |
+| Quota | Free-tier limits are per Google Cloud project and reset at midnight Pacific. Local rate limit (10/min/IP) + max 500-char input + 400 output tokens + max 6 history turns keep usage low. 429 from Gemini → `quota_exceeded`; 503 overload → `ai_busy`. On 429/5xx the backend retries once with `GEMINI_FALLBACK_MODEL`; the response's `model` field says which model answered. Live limits: AI Studio → Rate limits page. |
 
 ### System instruction (summary)
 > You are SAHAYAK, a patient helper for elderly people in India who are new to smartphones.
@@ -223,6 +223,7 @@ GEMINI_API_KEY=your-key-here
 GEMINI_MODEL=gemini-3.5-flash-lite
 GEMINI_TIMEOUT_SECONDS=20
 MAX_OUTPUT_TOKENS=400
+GEMINI_FALLBACK_MODEL=gemini-3.5-flash-lite
 RATE_LIMIT_PER_MINUTE=10
 ```
 

@@ -37,15 +37,16 @@ Token-efficient: a few meaningful checks per milestone, one integration pass, on
 |---|---|---|
 | AT-01 | ✅ Passed | pytest |
 | AT-02 | ✅ Passed | pytest (parametrised validation cases) |
-| AT-03 | ✅ Passed | pytest, Gemini mocked; also real-client timeout mapping |
-| AT-04 | ⏸ Not executed | Needs `GEMINI_API_KEY` in `sahayak_backend/.env` → `pytest -m live -s` |
+| AT-03 | ✅ Passed | pytest, Gemini mocked; timeout mapping; 503 → `ai_busy`; fallback model used when main model overloaded |
+| AT-04 | ✅ Passed | Real Gemini replies in EN and HI (Devanagari). `gemini-3.8-flash` returned 503 "high demand"; fallback `gemini-3.5-flash-lite` answered |
 | AT-05 | ✅ Passed | `flutter analyze`: no issues |
 | AT-06 | ✅ Passed | Widget test: Hindi Home labels |
 | AT-07 | ✅ Passed | 10 tutorials, EN/HI step counts equal |
 | AT-08 | ✅ Passed | 3 scam samples UNSAFE, bank sample SAFE |
 | Build | ✅ Passed | `flutter build apk --debug` → `app-debug.apk` |
 | Secret scan | ✅ Passed | No API-key pattern in git history |
-| IT-01 … IT-05 | ⏸ Not executed | Need a phone/emulator and a live key (no Android device was connected) |
+| Backend E2E (HTTP) | ✅ Passed | Running server: EN answer, follow-up used context, HI answer in Devanagari, OTP question → scam warning + 1930. One request got `ai_busy` 503 when both models were overloaded; retry succeeded |
+| IT-01 … IT-05 | ⏸ Not executed | Need a phone/emulator (no Android device was connected) |
 | Final manual checks | ⏸ Not executed | Need a device |
 
-Totals: backend 9 passed (2 live deselected); Flutter 4 passed.
+Totals: backend 11 offline + 2 live passed; Flutter 4 passed.

@@ -49,5 +49,5 @@ async def chat(body: ChatRequest, request: Request):
     if not limiter.allow(client_ip):
         return error_response(429, "rate_limited", "Too many questions. Please wait a minute.")
 
-    reply = await gemini.reply(body.message, body.language, body.history)
-    return ChatResponse(reply=reply, language=body.language, model=settings.gemini_model)
+    reply, model = await gemini.reply(body.message, body.language, body.history)
+    return ChatResponse(reply=reply, language=body.language, model=model)

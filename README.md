@@ -47,6 +47,7 @@ Check it: open http://localhost:8000/health → `"gemini_configured": true`.
 |---|---|---|
 | `GEMINI_API_KEY` | — | Your key (backend only) |
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Any current Gemini model id |
+| `GEMINI_FALLBACK_MODEL` | `gemini-3.5-flash-lite` | Tried once if the main model is overloaded (503) or out of quota (429); empty = off |
 | `GEMINI_TIMEOUT_SECONDS` | 20 | Backend → Gemini timeout |
 | `MAX_OUTPUT_TOKENS` | 400 | Reply length cap |
 | `RATE_LIMIT_PER_MINUTE` | 10 | Requests per minute per device |

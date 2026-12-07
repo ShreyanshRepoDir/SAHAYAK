@@ -32,13 +32,14 @@ def test_chat_success(monkeypatch):
 
     async def fake_reply(message, language, history):
         seen.update(message=message, language=language, history_len=len(history))
-        return "Open WhatsApp and tap the camera sign."
+        return "Open WhatsApp and tap the camera sign.", "test-model"
 
     monkeypatch.setattr(main.gemini, "reply", fake_reply)
     history = [{"role": "user", "text": f"q{i}"} for i in range(10)]
     r = client.post("/api/chat", json={"message": " How to video call? ", "language": "en", "history": history})
     assert r.status_code == 200
     assert r.json()["reply"].startswith("Open WhatsApp")
+    assert r.json()["model"] == "test-model"
     assert seen == {"message": "How to video call?", "language": "en", "history_len": 6}
 
 
@@ -48,6 +49,7 @@ def test_chat_success(monkeypatch):
         (AIServiceError("ai_timeout", 504, "slow"), 504, "ai_timeout"),
         (AIServiceError("quota_exceeded", 429, "quota"), 429, "quota_exceeded"),
         (AIServiceError("ai_not_configured", 503, "no key"), 503, "ai_not_configured"),
+        (AIServiceError("ai_busy", 503, "overloaded"), 503, "ai_busy"),
     ],
 )
 def test_chat_errors(monkeypatch, error, status, code):
@@ -74,6 +76,25 @@ def test_timeout_is_mapped(monkeypatch):
     with pytest.raises(AIServiceError) as info:
         asyncio.run(gc.reply("hi", "en", []))
     assert info.value.code == "ai_timeout"
+
+
+def test_fallback_model_used_when_primary_overloaded(monkeypatch):
+    """503 from the main model -> one retry on the fallback model."""
+    from app.config import Settings
+    from app.gemini_client import GeminiClient
+
+    gc = GeminiClient(Settings(gemini_api_key="test", gemini_model="main", gemini_fallback_model="backup"))
+    calls = []
+
+    async def fake_generate(model, *_):
+        calls.append(model)
+        if model == "main":
+            raise AIServiceError("ai_busy", 503, "overloaded", retryable=True)
+        return "ok"
+
+    monkeypatch.setattr(gc, "_generate", fake_generate)
+    assert asyncio.run(gc.reply("hi", "en", [])) == ("ok", "backup")
+    assert calls == ["main", "backup"]
 
 
 @pytest.mark.live
