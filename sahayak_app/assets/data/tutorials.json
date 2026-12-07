@@ -1,0 +1,122 @@
+[
+  {
+    "id": "video_call",
+    "icon": "video",
+    "title": {"en": "WhatsApp video call", "hi": "WhatsApp वीडियो कॉल"},
+    "steps": [
+      {"icon": "app", "text": {"en": "Open WhatsApp. Its icon is green with a white phone.", "hi": "WhatsApp खोलें। इसका निशान हरा है, उसमें सफ़ेद फ़ोन बना है।"}},
+      {"icon": "chat", "text": {"en": "Tap the chat of the person you want to call.", "hi": "जिसे कॉल करना है, उसकी चैट पर दबाएँ।"}, "tip": {"en": "You can also tap the search sign at the top and type their name.", "hi": "ऊपर खोज वाले निशान को दबाकर नाम भी लिख सकते हैं।"}},
+      {"icon": "video", "text": {"en": "At the top, tap the camera sign.", "hi": "ऊपर कैमरे वाले निशान को दबाएँ।"}},
+      {"icon": "wait", "text": {"en": "Wait for the person to answer. Hold the phone in front of your face.", "hi": "सामने वाले के फ़ोन उठाने तक रुकें। फ़ोन अपने चेहरे के सामने रखें।"}},
+      {"icon": "end", "text": {"en": "To end the call, tap the red button.", "hi": "कॉल ख़त्म करने के लिए लाल बटन दबाएँ।"}}
+    ]
+  },
+  {
+    "id": "upi",
+    "icon": "qr",
+    "title": {"en": "Send money by UPI", "hi": "UPI से पैसे भेजें"},
+    "steps": [
+      {"icon": "app", "text": {"en": "Open your UPI app, like Google Pay, PhonePe, Paytm or BHIM.", "hi": "अपना UPI ऐप खोलें, जैसे Google Pay, PhonePe, Paytm या BHIM।"}},
+      {"icon": "qr", "text": {"en": "Tap 'Scan QR' or 'Scan any QR'.", "hi": "'Scan QR' या 'Scan any QR' पर दबाएँ।"}},
+      {"icon": "camera", "text": {"en": "Point the camera at the shop's QR code until it is read.", "hi": "कैमरा दुकान के QR कोड की ओर रखें, जब तक वह पढ़ न ले।"}},
+      {"icon": "money", "text": {"en": "Check the shop name on the screen. Type the amount.", "hi": "स्क्रीन पर दुकान का नाम जाँचें। राशि लिखें।"}, "tip": {"en": "If the name looks wrong, stop and ask the shopkeeper.", "hi": "अगर नाम गलत लगे, तो रुकें और दुकानदार से पूछें।"}},
+      {"icon": "lock", "text": {"en": "Tap 'Pay' and enter your UPI PIN yourself.", "hi": "'Pay' दबाएँ और अपना UPI PIN ख़ुद डालें।"}, "warning": {"en": "Never tell your UPI PIN to anyone. You need the PIN only to SEND money, never to receive it.", "hi": "अपना UPI PIN किसी को न बताएँ। PIN सिर्फ़ पैसे भेजने के लिए चाहिए, पाने के लिए कभी नहीं।"}},
+      {"icon": "done", "text": {"en": "Wait for the green tick. Show it to the shopkeeper.", "hi": "हरे टिक का इंतज़ार करें। उसे दुकानदार को दिखाएँ।"}}
+    ]
+  },
+  {
+    "id": "hotspot",
+    "icon": "hotspot",
+    "title": {"en": "Turn on mobile hotspot", "hi": "मोबाइल हॉटस्पॉट चालू करें"},
+    "steps": [
+      {"icon": "data", "text": {"en": "Make sure your mobile data is on.", "hi": "देख लें कि आपका मोबाइल डेटा चालू है।"}},
+      {"icon": "settings", "text": {"en": "Open Settings. Tap 'Network & internet' or 'Connections'.", "hi": "Settings खोलें। 'Network & internet' या 'Connections' दबाएँ।"}},
+      {"icon": "hotspot", "text": {"en": "Tap 'Hotspot & tethering' or 'Mobile Hotspot'.", "hi": "'Hotspot & tethering' या 'Mobile Hotspot' दबाएँ।"}},
+      {"icon": "toggle", "text": {"en": "Turn on the switch for 'Wi-Fi hotspot'.", "hi": "'Wi-Fi hotspot' का बटन चालू करें।"}},
+      {"icon": "lock", "text": {"en": "Tell the other person the hotspot name and password shown here.", "hi": "यहाँ दिखा हॉटस्पॉट का नाम और पासवर्ड दूसरे व्यक्ति को बताएँ।"}, "tip": {"en": "Turn it off when done to save battery and data.", "hi": "काम होने पर बंद कर दें, ताकि बैटरी और डेटा बचे।"}}
+    ]
+  },
+  {
+    "id": "recharge",
+    "icon": "recharge",
+    "title": {"en": "Recharge your mobile", "hi": "मोबाइल रिचार्ज करें"},
+    "steps": [
+      {"icon": "app", "text": {"en": "Open your UPI app, like Google Pay or PhonePe.", "hi": "अपना UPI ऐप खोलें, जैसे Google Pay या PhonePe।"}},
+      {"icon": "recharge", "text": {"en": "Tap 'Mobile recharge'.", "hi": "'Mobile recharge' दबाएँ।"}},
+      {"icon": "contact", "text": {"en": "Choose your own number or type it.", "hi": "अपना नंबर चुनें या लिखें।"}},
+      {"icon": "list", "text": {"en": "Choose a plan. Check the price and the number of days.", "hi": "कोई प्लान चुनें। कीमत और दिनों की संख्या जाँचें।"}},
+      {"icon": "lock", "text": {"en": "Tap 'Pay' and enter your UPI PIN.", "hi": "'Pay' दबाएँ और अपना UPI PIN डालें।"}, "warning": {"en": "Recharge only inside the app. Never pay through links in SMS.", "hi": "रिचार्ज केवल ऐप के अंदर करें। SMS के लिंक से कभी भुगतान न करें।"}},
+      {"icon": "done", "text": {"en": "You will get a message when the recharge is done.", "hi": "रिचार्ज होने पर आपको मैसेज आएगा।"}}
+    ]
+  },
+  {
+    "id": "contact",
+    "icon": "contact",
+    "title": {"en": "Save a new contact", "hi": "नया नंबर सेव करें"},
+    "steps": [
+      {"icon": "app", "text": {"en": "Open the Phone or Contacts app.", "hi": "Phone या Contacts ऐप खोलें।"}},
+      {"icon": "add", "text": {"en": "Tap the '+' sign or 'Create new contact'.", "hi": "'+' निशान या 'Create new contact' दबाएँ।"}},
+      {"icon": "type", "text": {"en": "Type the person's name.", "hi": "व्यक्ति का नाम लिखें।"}},
+      {"icon": "phone", "text": {"en": "Type the phone number.", "hi": "फ़ोन नंबर लिखें।"}},
+      {"icon": "done", "text": {"en": "Tap 'Save'. The contact is now saved.", "hi": "'Save' दबाएँ। नंबर सेव हो गया।"}}
+    ]
+  },
+  {
+    "id": "voice_message",
+    "icon": "mic",
+    "title": {"en": "Send a WhatsApp voice message", "hi": "WhatsApp पर आवाज़ वाला मैसेज भेजें"},
+    "steps": [
+      {"icon": "chat", "text": {"en": "Open WhatsApp and tap the person's chat.", "hi": "WhatsApp खोलें और व्यक्ति की चैट दबाएँ।"}},
+      {"icon": "mic", "text": {"en": "Press and hold the microphone sign at the bottom right.", "hi": "नीचे दाईं ओर माइक के निशान को दबाकर रखें।"}},
+      {"icon": "talk", "text": {"en": "Keep holding and speak your message.", "hi": "दबाए रखें और अपना संदेश बोलें।"}},
+      {"icon": "send", "text": {"en": "Lift your finger. The message is sent.", "hi": "उँगली हटा लें। मैसेज चला जाएगा।"}, "tip": {"en": "To cancel, slide your finger to the left before lifting it.", "hi": "रद्द करना हो तो उँगली उठाने से पहले बाईं ओर खिसकाएँ।"}}
+    ]
+  },
+  {
+    "id": "photo",
+    "icon": "camera",
+    "title": {"en": "Take and share a photo", "hi": "फ़ोटो खींचें और भेजें"},
+    "steps": [
+      {"icon": "camera", "text": {"en": "Open the Camera app.", "hi": "Camera ऐप खोलें।"}},
+      {"icon": "touch", "text": {"en": "Point the phone and tap the big round button.", "hi": "फ़ोन सामने करें और बड़े गोल बटन को दबाएँ।"}},
+      {"icon": "gallery", "text": {"en": "Tap the small picture in the corner to see your photo.", "hi": "कोने की छोटी तस्वीर दबाकर अपनी फ़ोटो देखें।"}},
+      {"icon": "share", "text": {"en": "Tap 'Share' and choose WhatsApp.", "hi": "'Share' दबाएँ और WhatsApp चुनें।"}},
+      {"icon": "send", "text": {"en": "Choose the person and tap the send arrow.", "hi": "व्यक्ति चुनें और भेजने वाले तीर को दबाएँ।"}}
+    ]
+  },
+  {
+    "id": "text_size",
+    "icon": "text",
+    "title": {"en": "Make text bigger", "hi": "अक्षर बड़े करें"},
+    "steps": [
+      {"icon": "settings", "text": {"en": "Open Settings.", "hi": "Settings खोलें।"}},
+      {"icon": "display", "text": {"en": "Tap 'Display' or 'Display & brightness'.", "hi": "'Display' या 'Display & brightness' दबाएँ।"}},
+      {"icon": "text", "text": {"en": "Tap 'Font size' or 'Font size and style'.", "hi": "'Font size' या 'Font size and style' दबाएँ।"}},
+      {"icon": "slider", "text": {"en": "Move the slider to the right until the text is easy to read.", "hi": "स्लाइडर को दाईं ओर खिसकाएँ, जब तक अक्षर आसानी से न पढ़ें।"}}
+    ]
+  },
+  {
+    "id": "wifi",
+    "icon": "wifi",
+    "title": {"en": "Connect to Wi-Fi", "hi": "Wi-Fi से जुड़ें"},
+    "steps": [
+      {"icon": "settings", "text": {"en": "Open Settings. Tap 'Network & internet' or 'Connections'.", "hi": "Settings खोलें। 'Network & internet' या 'Connections' दबाएँ।"}},
+      {"icon": "wifi", "text": {"en": "Tap 'Wi-Fi' and turn the switch on.", "hi": "'Wi-Fi' दबाएँ और बटन चालू करें।"}},
+      {"icon": "list", "text": {"en": "Tap the name of your Wi-Fi in the list.", "hi": "सूची में अपने Wi-Fi का नाम दबाएँ।"}},
+      {"icon": "lock", "text": {"en": "Type the Wi-Fi password carefully.", "hi": "Wi-Fi का पासवर्ड ध्यान से लिखें।"}, "tip": {"en": "The password is often written on the back of the Wi-Fi box.", "hi": "पासवर्ड अक्सर Wi-Fi डिब्बे के पीछे लिखा होता है।"}},
+      {"icon": "done", "text": {"en": "Tap 'Connect'. 'Connected' appears under the name.", "hi": "'Connect' दबाएँ। नाम के नीचे 'Connected' दिखेगा।"}}
+    ]
+  },
+  {
+    "id": "block_spam",
+    "icon": "block",
+    "title": {"en": "Block a spam caller", "hi": "परेशान करने वाला नंबर ब्लॉक करें"},
+    "steps": [
+      {"icon": "app", "text": {"en": "Open the Phone app.", "hi": "Phone ऐप खोलें।"}},
+      {"icon": "list", "text": {"en": "Tap 'Recents' to see recent calls.", "hi": "हाल की कॉल देखने के लिए 'Recents' दबाएँ।"}},
+      {"icon": "touch", "text": {"en": "Press and hold the number you want to block.", "hi": "जिस नंबर को ब्लॉक करना है, उसे दबाकर रखें।"}},
+      {"icon": "block", "text": {"en": "Tap 'Block' or 'Block/report spam'.", "hi": "'Block' या 'Block/report spam' दबाएँ।"}},
+      {"icon": "done", "text": {"en": "Tap 'Block' again to confirm. This number cannot call you now.", "hi": "पक्का करने के लिए फिर से 'Block' दबाएँ। अब यह नंबर आपको कॉल नहीं कर पाएगा।"}, "tip": {"en": "Lost money to a scam? Call 1930 at once.", "hi": "धोखे में पैसे गए हों तो तुरंत 1930 पर कॉल करें।"}}
+    ]
+  }
+]
