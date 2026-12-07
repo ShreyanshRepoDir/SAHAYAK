@@ -49,7 +49,6 @@ class _ScamInputScreenState extends State<ScamInputScreen> {
       body: SafeArea(
         top: false,
         child: Column(children: [
-          const DemoBanner(textKey: 'demo_scam_banner'),
           Expanded(
             child: ListView(padding: const EdgeInsets.fromLTRB(16, 10, 16, 16), children: [
               Text(context.tr('scam_title'), style: serif(size: 28)),

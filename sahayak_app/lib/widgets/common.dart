@@ -185,67 +185,6 @@ class ChevronDot extends StatelessWidget {
   }
 }
 
-/// Small amber "DEMO" tag.
-class DemoTag extends StatelessWidget {
-  const DemoTag({super.key});
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-      decoration: BoxDecoration(color: AppColors.demoBg, borderRadius: BorderRadius.circular(10)),
-      child: Text(context.tr('demo_label'), style: sans(size: 12, weight: FontWeight.w700, color: AppColors.demoText, height: 1.2)),
-    );
-  }
-}
-
-/// Amber pill under the header on every demonstration screen.
-/// Tapping it explains that the screen is a demonstration.
-class DemoBanner extends StatelessWidget {
-  final String textKey;
-  const DemoBanner({super.key, required this.textKey});
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(14, 0, 14, 4),
-      child: Material(
-        color: AppColors.demoBg,
-        shape: const StadiumBorder(),
-        child: InkWell(
-          customBorder: const StadiumBorder(),
-          onTap: () => showDemoInfo(context),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-            child: Row(children: [
-              const Icon(Icons.info_outline_rounded, size: 20, color: AppColors.demoText),
-              const SizedBox(width: 8),
-              Expanded(child: Text(context.tr(textKey), style: sans(size: 15, weight: FontWeight.w700, color: AppColors.demoText, height: 1.25))),
-            ]),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-void showDemoInfo(BuildContext context) {
-  showModalBottomSheet(
-    context: context,
-    backgroundColor: AppColors.background,
-    shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(28))),
-    builder: (sheetContext) => Padding(
-      padding: const EdgeInsets.fromLTRB(24, 28, 24, 24),
-      child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text(context.trNow('demo_sheet_title'), style: serif(size: 26)),
-        const SizedBox(height: 12),
-        Text(context.trNow('demo_sheet_body'), style: sans(size: 19, color: AppColors.textSoft)),
-        const SizedBox(height: 20),
-        PillButton(label: context.trNow('ok'), onPressed: () => Navigator.pop(sheetContext)),
-      ]),
-    ),
-  );
-}
-
 /// Pill-shaped choice used for options (language, dose, days…).
 class ChoicePill extends StatelessWidget {
   final String label;

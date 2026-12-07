@@ -28,7 +28,6 @@ class _RemindersScreenState extends State<RemindersScreen> {
       body: SafeArea(
         top: false,
         child: Column(children: [
-          const DemoBanner(textKey: 'demo_reminders_banner'),
           Padding(
             padding: const EdgeInsets.fromLTRB(14, 10, 14, 6),
             child: Container(

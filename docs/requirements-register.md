@@ -23,7 +23,7 @@
 | FR-13 | Privacy demo: before/after masking of sample OTP and phone number, with explanation. | Demonstration | P1 | MP, SYN O2 | Completed |
 | FR-14 | Reminders demo: dashboard, medicine form, bill form, sample list, detail, illustrative status. | Demonstration | P1 | MP, SYN O3 | Completed |
 | FR-15 | SOS demo: big SOS button, sample contacts, sample location, sample message, demo confirmation. | Demonstration | P1 | MP, SYN O3 | Completed |
-| FR-16 | Every demonstration screen shows a visible "Demo – sample data" label. | Demonstration | P1 | MP, REC R3 | Completed |
+| FR-16 | Every demonstration screen shows a visible "Demo – sample data" label. | Demonstration | P1 | MP, REC R3 | Dropped (team decision 2026-12-07: labels removed; demos listed in About, README and DEMO_GUIDE) |
 | FR-17 | Settings: language, text size, speech speed, server address, about/disclaimer. | Functional | P2 | ASM | Completed |
 | FR-18 | Backend masks OTPs/phone numbers in chat text before calling Gemini. | Functional | P3 | REC R1 (declined by team) | Dropped (out of scope) |
 | FR-19 | Smartphone advisor (4 questions → suggested phones). | Optional | P3 | SYN O3 | Not started (optional) |

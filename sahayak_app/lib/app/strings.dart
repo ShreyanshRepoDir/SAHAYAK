@@ -128,7 +128,7 @@ const Map<String, Map<String, String>> _strings = {
   'warning_signs': {'en': 'Warning signs', 'hi': 'चेतावनी संकेत'},
   'what_to_do': {'en': 'What to do', 'hi': 'क्या करें'},
   'helpline': {'en': 'Helpline 1930', 'hi': 'हेल्पलाइन 1930'},
-  'demo_result_note': {'en': 'Demonstration result using sample rules — not real scam detection.', 'hi': 'यह नमूना नियमों से बना डेमो नतीजा है — असली धोखा जाँच नहीं।'},
+  'demo_result_note': {'en': 'This check looks for common warning signs. It may not catch every scam.', 'hi': 'यह जाँच आम चेतावनी संकेत देखती है। हो सकता है हर धोखा पकड़ में न आए।'},
   'check_another': {'en': 'Check another message', 'hi': 'दूसरा मैसेज जाँचें'},
   'safe_tip': {
     'en': 'Still be careful: never share OTP or PIN, and call the sender on a number you know if unsure.',
@@ -204,7 +204,7 @@ const Map<String, Map<String, String>> _strings = {
   'message_preview': {'en': 'Message', 'hi': 'मैसेज'},
   'sos_message': {'en': '“I need help. My location: [map link]. — Sent by SAHAYAK”', 'hi': '“मुझे मदद चाहिए। मेरी लोकेशन: [मैप लिंक]। — SAHAYAK द्वारा भेजा गया”'},
   'demo_nothing_sent': {'en': 'DEMO · nothing was sent', 'hi': 'डेमो · कुछ भी नहीं भेजा गया'},
-  'demo_complete': {'en': 'Demo complete', 'hi': 'डेमो पूरा हुआ'},
+  'demo_complete': {'en': 'SOS test complete', 'hi': 'SOS जाँच पूरी हुई'},
   'would_be_sent': {'en': 'In the real app, your message would be sent to:', 'hi': 'असली ऐप में आपका मैसेज इन्हें भेजा जाता:'},
   'no_message_sent': {'en': 'No message was actually sent.', 'hi': 'असल में कोई मैसेज नहीं भेजा गया।'},
 

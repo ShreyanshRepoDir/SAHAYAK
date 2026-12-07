@@ -22,7 +22,6 @@ class _PrivacyScreenState extends State<PrivacyScreen> {
     return Scaffold(
       appBar: SahayakHeader(title: context.tr('privacy')),
       body: ListView(padding: const EdgeInsets.only(bottom: 24), children: [
-        const DemoBanner(textKey: 'demo_examples_banner'),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [

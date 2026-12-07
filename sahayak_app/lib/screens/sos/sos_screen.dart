@@ -54,7 +54,6 @@ class _SosScreenState extends State<SosScreen> with SingleTickerProviderStateMix
 
   Widget _main(BuildContext context, String lang) {
     return ListView(padding: const EdgeInsets.only(bottom: 20), children: [
-      const DemoBanner(textKey: 'demo_sos_banner'),
       const SizedBox(height: 12),
       Center(
         child: Semantics(
@@ -150,7 +149,6 @@ class _SosScreenState extends State<SosScreen> with SingleTickerProviderStateMix
 
   Widget _confirmation(BuildContext context, String lang) {
     return Column(children: [
-      const DemoBanner(textKey: 'demo_nothing_sent'),
       Expanded(
         child: ListView(padding: const EdgeInsets.all(20), children: [
           Center(

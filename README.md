@@ -14,7 +14,7 @@ BMSIT&M · CSE · Mini Project 2026-27 · Batch 7
 | Medicine & Bill Reminders | Demonstration | Sample list and forms. **No** real notifications |
 | Emergency SOS | Demonstration | Sample contacts and location. **No** GPS, **no** SMS |
 
-Every demonstration screen shows a yellow **DEMO** banner.
+Demonstration modules have no on-screen DEMO label (team decision, 2026-12-07). They are identified in this README, the About screen and the demo guide. The SOS confirmation still says no message was sent, and the scam result notes it may not catch every scam.
 
 ## Repository layout
 ```

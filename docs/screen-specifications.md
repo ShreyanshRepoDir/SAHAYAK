@@ -104,8 +104,8 @@ Flat structure: every module is one tap from Home; the deepest screen is 3 level
 ### S04 Home dashboard
 - **App bar:** "Namaste 🙏" / "नमस्ते 🙏", ⚙ Settings icon (right).
 - **Hero card (primary bg):** "Ask me anything / कुछ भी पूछें" + 96 dp white `MicButton` + "Tap to speak". Tap → S05 and starts listening immediately.
-- **Grid 2 × 2 `ModuleTile`s:** Learn Phone · Scam Shield (DEMO tag) · Privacy (DEMO tag) · Reminders (DEMO tag).
-- **SOS bar:** full-width red 72 dp button "SOS – Emergency" with DEMO tag → S14.
+- **Grid 2 × 2 `ModuleTile`s:** Learn Phone · Scam Shield · Privacy · Reminders (no DEMO tags, team decision 2026-12-07).
+- **SOS bar:** full-width red 72 dp button "SOS – Emergency" → S14.
 - Small "Type a question" text link under the hero → S05 with keyboard.
 - Scrolls at Extra-large text size.
 

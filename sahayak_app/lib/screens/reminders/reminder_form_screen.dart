@@ -111,7 +111,6 @@ class _ReminderFormScreenState extends State<ReminderFormScreen> {
       body: SafeArea(
         top: false,
         child: Column(children: [
-          const DemoBanner(textKey: 'demo_session_banner'),
           Expanded(
             child: ListView(padding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: _medicine ? _medicineFields() : _billFields()),
           ),

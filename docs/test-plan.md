@@ -28,7 +28,7 @@ Token-efficient: a few meaningful checks per milestone, one integration pass, on
 ## Final manual checks
 - Release APK installs and launches on Android 8+.
 - Text-size Extra large: no clipped text on Home, Chat, Tutorial step.
-- All demo screens show DEMO banner.
+- SOS confirmation says no message was sent; scam result shows the "may not catch every scam" note.
 - `git log -p | grep -i "AIza"` returns nothing (no key committed).
 
 ## Results (2026-12-07)

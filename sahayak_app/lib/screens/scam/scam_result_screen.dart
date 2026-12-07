@@ -24,7 +24,6 @@ class ScamResultScreen extends StatelessWidget {
       body: SafeArea(
         top: false,
         child: ListView(padding: const EdgeInsets.fromLTRB(0, 0, 0, 20), children: [
-          const DemoBanner(textKey: 'demo_scam_banner'),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [

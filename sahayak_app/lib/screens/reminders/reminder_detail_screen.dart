@@ -25,7 +25,6 @@ class ReminderDetailScreen extends StatelessWidget {
       body: SafeArea(
         top: false,
         child: Column(children: [
-          const DemoBanner(textKey: 'demo_reminders_banner'),
           Expanded(
             child: ListView(padding: const EdgeInsets.all(16), children: [
               Center(

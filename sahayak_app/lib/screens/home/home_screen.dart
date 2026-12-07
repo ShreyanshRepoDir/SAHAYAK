@@ -61,9 +61,9 @@ class HomeScreen extends StatelessWidget {
                 childAspectRatio: 1.05,
                 children: [
                   _ModuleCard(icon: Icons.menu_book_rounded, tint: Tint.sage, titleKey: 'learn_phone', subKey: 'learn_phone_sub', route: Routes.tutorials),
-                  _ModuleCard(icon: Icons.shield_outlined, tint: Tint.rose, titleKey: 'scam_shield', subKey: 'scam_shield_sub', route: Routes.scam, demo: true),
-                  _ModuleCard(icon: Icons.lock_outline_rounded, tint: Tint.lavender, titleKey: 'privacy', subKey: 'privacy_tile_sub', route: Routes.privacy, demo: true),
-                  _ModuleCard(icon: Icons.notifications_none_rounded, tint: Tint.peach, titleKey: 'reminders', subKey: 'reminders_sub', route: Routes.reminders, demo: true),
+                  _ModuleCard(icon: Icons.shield_outlined, tint: Tint.rose, titleKey: 'scam_shield', subKey: 'scam_shield_sub', route: Routes.scam),
+                  _ModuleCard(icon: Icons.lock_outline_rounded, tint: Tint.lavender, titleKey: 'privacy', subKey: 'privacy_tile_sub', route: Routes.privacy),
+                  _ModuleCard(icon: Icons.notifications_none_rounded, tint: Tint.peach, titleKey: 'reminders', subKey: 'reminders_sub', route: Routes.reminders),
                 ],
               ),
               const SizedBox(height: 14),
@@ -73,8 +73,6 @@ class HomeScreen extends StatelessWidget {
                 color: AppColors.danger,
                 onPressed: () => Navigator.pushNamed(context, Routes.sos),
               ),
-              const SizedBox(height: 6),
-              Center(child: Text('${context.tr('demo_label')}: SOS', style: sans(size: 14, color: AppColors.textMuted))),
             ],
           ),
         ),
@@ -129,21 +127,19 @@ class _ModuleCard extends StatelessWidget {
   final IconData icon;
   final Tint tint;
   final String titleKey, subKey, route;
-  final bool demo;
   const _ModuleCard({
     required this.icon,
     required this.tint,
     required this.titleKey,
     required this.subKey,
     required this.route,
-    this.demo = false,
   });
 
   @override
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: '${context.tr(titleKey)}${demo ? ', ${context.tr('demo_label')}' : ''}',
+      label: context.tr(titleKey),
       excludeSemantics: true,
       child: SoftCard(
         color: tint.background,
@@ -155,7 +151,6 @@ class _ModuleCard extends StatelessWidget {
           Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
             IconChip(icon: icon, tint: tint, size: 46),
             const Spacer(),
-            if (demo) const DemoTag(),
           ]),
           const Spacer(),
           Text(context.tr(titleKey), style: serif(size: 19), maxLines: 2),
